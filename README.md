@@ -14,9 +14,8 @@
 ![Contato](assets/contact.png)
 
 <p>
-<a href="https://www.linkedin.com/in/nicoleavieira" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-14101A?style=for-the-badge&logo=linkedin&logoColor=B79CFF" alt="LinkedIn" /></a>
+<a href="https://www.linkedin.com/in/nicoleavieira/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-14101A?style=for-the-badge&logo=linkedin&logoColor=B79CFF" alt="LinkedIn" /></a>
 <a href="mailto:contactnavieira@gmail.com"><img src="https://img.shields.io/badge/E--mail-14101A?style=for-the-badge&logo=gmail&logoColor=5EE6D1" alt="E-mail" /></a>
-<a href="https://ousie.com.br" target="_blank"><img src="https://img.shields.io/badge/Ousiê-14101A?style=for-the-badge&logoColor=D9A59B" alt="Ousiê" /></a>
 </p>
 
 </div>
