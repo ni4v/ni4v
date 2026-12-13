@@ -8,8 +8,6 @@
 
 ![Projetos](assets/projects.png)
 
-<img src="https://github-readme-stats.vercel.app/api?username=ni4v&show_icons=true&hide_border=true&bg_color=07060C&title_color=B79CFF&icon_color=5EE6D1&text_color=F6EDE4&border_color=1C1A26" width="60%" />
-
 ![Vamos conversar](assets/contact_header.png)
 
 <p>
